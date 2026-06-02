@@ -1,10 +1,10 @@
-# 📊 Sales Dashboard 2022–2024
+# Sales Dashboard 2022–2024
 
 A production-grade sales analytics dashboard built with **Next.js 15**, **TypeScript**, **Tailwind CSS**, and **Recharts**. The data is modelled after the [Kaggle Retail Sales Dataset](https://www.kaggle.com/datasets/mohammadtalib786/retail-sales-dataset) covering Electronics, Clothing, Beauty, and Home & Garden categories across US regions.
 
 ---
 
-## ✨ Features
+## Features
 
 | Feature | Description |
 |---|---|
@@ -55,7 +55,7 @@ types/
 
 ---
 
-## 🚀 Setup & Running Locally
+## Setup & Running Locally
 
 ### Prerequisites
 - **Node.js** ≥ 18.17
@@ -98,7 +98,7 @@ npm start
 
 ---
 
-## 📦 Data Source
+## Data Source
 
 Mock data is modelled after the [Kaggle Retail Sales Dataset](https://www.kaggle.com/datasets/mohammadtalib786/retail-sales-dataset) with realistic monthly fluctuations, seasonal peaks (Nov/Dec), and year-over-year growth patterns across four product categories and four US regions.
 
@@ -118,7 +118,7 @@ Then in the dashboard page, use `fetch("/api/sales")` inside a `useEffect` or Re
 
 ---
 
-## 🔮 Enhancements Roadmap
+## Enhancements Roadmap
 
 - [ ] Real API integration (REST / GraphQL)
 - [ ] Export to CSV / PDF
@@ -128,6 +128,6 @@ Then in the dashboard page, use `fetch("/api/sales")` inside a `useEffect` or Re
 
 ---
 
-## 📄 License
+## License
 
 MIT
